@@ -64,10 +64,6 @@ See https://github.com/nodejs/io.js/pull/1411
 
 Not sure if it actually breaks anything. See github.com/nodejs/io.js/pull/1561.
 
-### util: fixed behavior of isObject()
-
-See https://github.com/nodejs/io.js/pull/822. This was labeled as semver-major, but was closed in favor of a documentation update.
-
 ### assert: check object prototype in `deepEqual`
 
 See https://github.com/nodejs/io.js/pull/621.
