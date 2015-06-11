@@ -22,6 +22,11 @@ major+).
 
 ## The actual list of breaking changes
 
+### RC4 disabled from the list of ciphers
+
+See https://github.com/nodejs/io.js/pull/826. Potentially mitigated if https://github.com/nodejs/node/issues/39
+is merged.
+
 ### SSLv2/SSLv3 support removed
 
 See https://github.com/nodejs/node/issues/20 for more details.
