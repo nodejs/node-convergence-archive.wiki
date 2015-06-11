@@ -15,7 +15,7 @@ joyent-node).
 * [The document that describes breaking changes between io.js
 releases](https://github.com/nodejs/io.js/wiki/Breaking-Changes).
 
-* The list of issues/PRs in nodejs/io.js that were considered as needing a major
+* [The list of issues/PRs in nodejs/io.js that were considered as needing a major
 version bump according to
 semver](https://github.com/nodejs/io.js/issues?utf8=✓&q=label%3Asemver-
 major+).
