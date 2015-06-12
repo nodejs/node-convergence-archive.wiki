@@ -20,6 +20,8 @@ version bump according to
 semver](https://github.com/nodejs/io.js/issues?utf8=✓&q=label%3Asemver-
 major+).
 
+* The document that describes [API changes in V8](https://docs.google.com/document/d/1g8JFi8T_oAE_7uAri7Njtig7fKaPDfotU6huOa1alds/edit).
+
 ## The actual list of breaking changes
 
 ### RC4 disabled from the list of ciphers
